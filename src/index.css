@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for active NavLink */
+.nav-link.active {
+  @apply text-primary font-semibold border-b-2 border-primary;
+}
+
+/* Base styles for body and headings */
+body {
+  @apply font-sans text-gray-800 bg-light;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-serif text-dark;
+}
